@@ -3,7 +3,7 @@ pipeline {
     environment {
         REGISTRY = "localhost:5000"
         IMAGE_NAME = "abh-app"
-        DOCKER_CMD = "C:\\Users\\anjal\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe"
+        DOCKER_CMD ="C:\\Users\\Aayush M\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe"
     }
     stages {
         stage('1. Checkout Code') {
@@ -13,7 +13,7 @@ pipeline {
         }
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\\Python315\\python.exe app.py'
+                bat '"C:\\Users\\Aayush M\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" app.py'
             }
         }
         stage('3. Build & Tag Docker Image') {
